@@ -1,0 +1,5 @@
+[
+  { "id": 1, "nombre": "Consulta General", "duracion": "30 min", "precio": 5000 },
+  { "id": 2, "nombre": "Odontología", "duracion": "45 min", "precio": 8000 },
+  { "id": 3, "nombre": "Kinesiología", "duracion": "60 min", "precio": 6500 }
+]

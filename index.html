@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Turnos</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Reserva tu Turno</h1>
+        
+        <form id="form-turnos">
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" value="Juan Pérez" required> <label for="servicio">Servicio:</label>
+            <select id="servicio" required>
+                <option value="" disabled selected>Cargando servicios...</option>
+            </select>
+
+            <label for="fecha">Fecha:</label>
+            <input type="date" id="fecha" required>
+
+            <label for="hora">Hora:</label>
+            <input type="time" id="hora" value="10:00" required> <button type="submit">Agendar Turno</button>
+        </form>
+
+        <h2>Mis Turnos Agendados</h2>
+        <div id="lista-turnos">
+            <p>No hay turnos agendados aún.</p>
+        </div>
+    </div>
+
+</body>
+</html>
